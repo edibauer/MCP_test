@@ -1,0 +1,35 @@
+{
+  "mcpServers": {
+    "puppeteer": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-puppeteer"
+      ]
+    },
+    "sumar": {
+      "command": "/home/edibauer/.local/bin/uv",
+      "args": [
+        "run",
+        "--directory",
+        "/home/edibauer/Desktop/MCP/mcp_sum", 
+        "server.py"]
+    },
+    "crear_cdl": {
+      "command": "/home/edibauer/.local/bin/uv",
+      "args": [
+        "run",
+        "--directory",
+        "/home/edibauer/Desktop/MCP/mcp_sum", 
+        "pandas_MCP.py"]
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "${workspaceFolder}"
+      ]
+    }
+  }
+}
